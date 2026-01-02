@@ -1,0 +1,1 @@
+global.dois_jodadores = !global.dois_jodadores;
