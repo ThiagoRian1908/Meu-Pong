@@ -39,12 +39,14 @@
     {"id":{"name":"obj_botao_jogar","path":"objects/obj_botao_jogar/obj_botao_jogar.yy",},},
     {"id":{"name":"obj_botao_modo","path":"objects/obj_botao_modo/obj_botao_modo.yy",},},
     {"id":{"name":"obj_colisao","path":"objects/obj_colisao/obj_colisao.yy",},},
+    {"id":{"name":"obj_duasbolas","path":"objects/obj_duasbolas/obj_duasbolas.yy",},},
     {"id":{"name":"obj_gol","path":"objects/obj_gol/obj_gol.yy",},},
     {"id":{"name":"obj_musica","path":"objects/obj_musica/obj_musica.yy",},},
     {"id":{"name":"obj_pontos","path":"objects/obj_pontos/obj_pontos.yy",},},
     {"id":{"name":"obj_raquete","path":"objects/obj_raquete/obj_raquete.yy",},},
     {"id":{"name":"obj_raquete2","path":"objects/obj_raquete2/obj_raquete2.yy",},},
     {"id":{"name":"rm_inicial","path":"rooms/rm_inicial/rm_inicial.yy",},},
+    {"id":{"name":"rm_partida_teste","path":"rooms/rm_partida_teste/rm_partida_teste.yy",},},
     {"id":{"name":"rm_partida","path":"rooms/rm_partida/rm_partida.yy",},},
     {"id":{"name":"Script1","path":"scripts/Script1/Script1.yy",},},
     {"id":{"name":"snd_bola","path":"sounds/snd_bola/snd_bola.yy",},},
@@ -66,6 +68,7 @@
   "RoomOrderNodes":[
     {"roomId":{"name":"rm_inicial","path":"rooms/rm_inicial/rm_inicial.yy",},},
     {"roomId":{"name":"rm_partida","path":"rooms/rm_partida/rm_partida.yy",},},
+    {"roomId":{"name":"rm_partida_teste","path":"rooms/rm_partida_teste/rm_partida_teste.yy",},},
   ],
   "templateType":"game",
   "TextureGroups":[

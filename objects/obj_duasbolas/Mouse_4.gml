@@ -1,0 +1,1 @@
+global.duas_bolas = !global.duas_bolas;

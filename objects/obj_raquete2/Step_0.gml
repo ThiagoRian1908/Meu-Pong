@@ -18,5 +18,4 @@ else
 {
 	vspeed = 0;
 }
-	
-	
+
